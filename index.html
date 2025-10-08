@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ShareMate Ethiopia — Peer Equipment Rental (Pilot, Addis Ababa)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="brand">ShareMate Ethiopia</h1>
+      <nav class="nav">
+        <a href="#how">How it Works</a>
+        <a href="#pilot">Pilot Plan</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#join">Join Pilot</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h2>Rent, Lend & Earn — Safely</h2>
+        <p class="lead">Peer-to-peer equipment rental platform for Addis Ababa. Tools, event gear, cameras and more — income for owners, affordable access for renters.</p>
+        <div class="cta-row">
+          <a class="btn primary" href="#join">Join the Pilot</a>
+          <a class="btn outline" href="#pilot">See Pilot Plan</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="container how">
+      <h3>How ShareMate Works</h3>
+      <div class="grid-3">
+        <div class="card">
+          <h4>List Your Item</h4>
+          <p>Owners create a listing with photos, availability and price.</p>
+        </div>
+        <div class="card">
+          <h4>Book & Pay Securely</h4>
+          <p>Renters find items, book, and pay through trusted local payment methods.</p>
+        </div>
+        <div class="card">
+          <h4>Handover & Return</h4>
+          <p>Digital inspection, deposit protection and support for disputes.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pilot" class="container pilot">
+      <h3>6-Month Pilot Summary (Addis Ababa)</h3>
+      <p>We will validate demand, operations, trust mechanisms and revenue model across central Addis neighborhoods. Target: 300+ listings, 200+ renters, and >200 rentals in 6 months.</p>
+      <ul class="pilot-list">
+        <li>Months 1–2: Setup, MVP build, owner recruitment</li>
+        <li>Months 3–5: Soft launch, iterations, partnerships</li>
+        <li>Month 6: Evaluation and scale decision</li>
+      </ul>
+      <div class="docs">
+        <a class="btn" href="sandbox:/mnt/data/ShareMate_Pilot_Proposal.pdf" target="_blank">Download Full Pilot Proposal (PDF)</a>
+        <a class="btn" href="sandbox:/mnt/data/RideMate_CarRental_Onboarding_Checklist.pdf" target="_blank">Download Car Rental Checklist (PDF)</a>
+      </div>
+    </section>
+
+    <section id="pricing" class="container pricing">
+      <h3>Pricing & Revenue Model</h3>
+      <div class="grid-2">
+        <div class="card">
+          <h4>Platform Commission</h4>
+          <p>10–15% on each booking (recommended pilot rate).</p>
+        </div>
+        <div class="card">
+          <h4>Optional Fees</h4>
+          <p>Damage protection, featured listings, logistics & delivery fees.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="join" class="container join">
+      <h3>Join the Pilot — Owners & Renters</h3>
+      <div class="grid-2">
+        <div class="panel">
+          <h4>Owner Signup</h4>
+          <form id="ownerForm">
+            <label>Full name<input type="text" name="name" required></label>
+            <label>Phone (WhatsApp preferred)<input type="text" name="phone" required></label>
+            <label>Email (optional)<input type="email" name="email"></label>
+            <label>City / Area<input type="text" name="area" value="Addis Ababa" required></label>
+            <label>Item category<select name="category">
+              <option>Tools</option><option>Event Gear</option><option>Camera & AV</option><option>Construction</option><option>Other</option>
+            </select></label>
+            <label>Short description<textarea name="desc" rows="3"></textarea></label>
+            <button type="submit" class="btn primary">Sign up as Owner</button>
+          </form>
+        </div>
+        <div class="panel">
+          <h4>Renter Signup</h4>
+          <form id="renterForm">
+            <label>Full name<input type="text" name="rname" required></label>
+            <label>Phone (WhatsApp preferred)<input type="text" name="rphone" required></label>
+            <label>Email<input type="email" name="remail"></label>
+            <label>What are you looking for?<input type="text" name="rsearch" placeholder="e.g. Projector for 2 days"></label>
+            <button type="submit" class="btn primary">Sign up as Renter</button>
+          </form>
+        </div>
+      </div>
+      <p class="muted">By joining the pilot, you agree to be contacted by the ShareMate team for onboarding and verification.</p>
+    </section>
+
+    <section class="container contact">
+      <h3>Contact & Partnerships</h3>
+      <p>If you are a hardware store, event rental shop, university or insurer interested in partnership please email: <a href="mailto:pilot@sharemate.et">pilot@sharemate.et</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© ShareMate Ethiopia — Pilot in Addis Ababa • Built for community sharing</small>
+    </div>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
